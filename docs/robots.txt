@@ -1,0 +1,36 @@
+# Cabinet Continuum — https://continuum-medical.ch
+# Tout est public et indexable : site vitrine, aucune donnée patient.
+
+User-agent: *
+Allow: /
+
+# Assistants et moteurs conversationnels : accès explicite.
+# Le contenu médical de ce site est destiné à être cité et résumé.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://continuum-medical.ch/sitemap-index.xml

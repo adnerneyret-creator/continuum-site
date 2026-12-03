@@ -1,0 +1,18 @@
+{
+  "name": "Cabinet Continuum",
+  "short_name": "Continuum",
+  "description": "Médecine générale en continu — avenue de Malley 8, Renens VD",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F3F6F8",
+  "theme_color": "#24506E",
+  "lang": "fr-CH",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
